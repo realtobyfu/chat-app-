@@ -47,7 +47,7 @@ final class ChatViewModel: Identifiable {
     // so we can cancel it and it doesn't spill out into different views
     // different
     // Booleans need to be named as an assertion on the received "is..." 'has...'
-    init(roomId: String, service: ChatServiceProtocol) {
+    init(roomId: String, service: any ChatServiceProtocol) {
         self.roomId = roomId
         self.service = service
     }
@@ -102,7 +102,6 @@ final class ChatViewModel: Identifiable {
 
 struct ChatView: View {
     @State var viewModel: ChatViewModel
-    @Environment(\.chatService) var chatService
 
     init(chatViewModel: ChatViewModel) {
         self.viewModel = chatViewModel

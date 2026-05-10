@@ -15,7 +15,7 @@ struct ContentView: View {
         NavigationStack {
             List {
                 NavigationLink("tobias") {
-                    ChatView(chatViewModel: ChatViewModel(roomId: "tobias", service: chatService as! ChatService))
+                    ChatView(chatViewModel: ChatViewModel(roomId: "tobias", service: chatService))
                 }
             }
         }
